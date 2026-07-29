@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ครบรอบ 8 เดือน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700;800&family=Noto+Serif+Thai:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="photo-stack">
+          <img class="photo photo-main" src="assets/cover.png" alt="" />
+          <img class="photo photo-side" src="assets/avatar.png" alt="" />
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">8 เดือน กับคนโปรดของเค้า</p>
+        <h1 id="hero-title">สุขสันต์วันครบรอบ 8 เดือน</h1>
+        <p class="lead">
+          ขอบคุณสำหรับรูปน่ารัก ๆ เกมดึก ๆ เสียงหัวเราะ ความงอแงนิดหน่อย
+          และทุกวันที่อบอุ่นขึ้นเพราะมีเธออยู่ด้วยกัน
+        </p>
+        <div class="hero-actions">
+          <button class="primary" type="button" data-scroll="#letter">เปิดจดหมาย</button>
+          <button class="secondary" type="button" data-scroll="#memories">ดูความทรงจำ</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="memories" class="memory-grid" aria-label="ความทรงจำที่ชอบ">
+      <article class="memory-card tall">
+        <img src="assets/police.png" alt="" />
+        <h2>คู่หูสายป่วน</h2>
+        <p>เสื้อคู่ แสงไฟตอนกลางคืน และความวุ่นวายที่น่ารักที่สุดเวลาเราอยู่ด้วยกัน</p>
+      </article>
+      <article class="memory-card">
+        <img src="assets/game.png" alt="" />
+        <h2>เควสต์น่ารักของเรา</h2>
+        <p>ตัวละครตัวจิ๋ว พร็อพตลก ๆ และโลกเล็ก ๆ ที่เหมือนสร้างมาให้เราได้อยู่ด้วยกัน</p>
+      </article>
+      <article class="memory-card">
+        <img src="assets/valorant.png" alt="" />
+        <h2>โมเมนต์คลัตช์</h2>
+        <p>จะแพ้หรือชนะ ส่วนที่ชอบที่สุดก็ยังเป็นตอนที่ได้ยินเสียงเธอหลังจบรอบอยู่ดี</p>
+      </article>
+      <article class="memory-card">
+        <img src="assets/forest.png" alt="" />
+        <h2>ออกสำรวจด้วยกัน</h2>
+        <p>แม้แต่ช่วงเงียบ ๆ ก็ยังสดใสขึ้นได้ แค่เราได้เดินเล่นอยู่ในที่เดียวกัน</p>
+      </article>
+    </section>
+
+    <section id="letter" class="letter">
+      <div class="letter-inner">
+        <p class="eyebrow">ข้อความเล็ก ๆ</p>
+        <h2>ถึงคนโปรดของเค้า</h2>
+        <p>
+          8 เดือนอาจดูเหมือนเป็นแค่ตัวเลข แต่สำหรับเค้ามันเต็มไปด้วยเรื่องเล็ก ๆ
+          ที่ไม่อยากลืมเลย ขอบคุณที่อยู่ด้วยกัน หัวเราะด้วยกัน เล่นเกมด้วยกัน
+          ถ่ายรูปด้วยกัน และทำให้วันธรรมดา ๆ รู้สึกพิเศษขึ้นเสมอ
+        </p>
+        <p>
+          น่ารัก ขี้เล่น งอแงนิด ๆ และตั้งใจทำให้เธอหมดใจเลย
+        </p>
+      </div>
+    </section>
+
+    <section class="countdown" aria-label="ตัวนับวันครบรอบ">
+      <div>
+        <span id="daysTogether">244</span>
+        <p>วันที่อยู่ด้วยกัน</p>
+      </div>
+      <div>
+        <span>8</span>
+        <p>เดือนที่รักกัน</p>
+      </div>
+      <div>
+        <span>1</span>
+        <p>เรื่องราวของเรา</p>
+      </div>
+    </section>
+  </main>
+
+  <button class="music-toggle" type="button" aria-pressed="false" aria-label="เปิดปิดหัวใจลอย">
+    <span>หัวใจ</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
